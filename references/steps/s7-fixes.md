@@ -12,7 +12,7 @@ record that in the run log and skip to s8 (the gate's first branch covers it).
   answer-first copy inline: the first 1–2 sentences of a section answer the heading's
   implied question, paragraphs 2–3 sentences, H2/H3s phrased as the user's question.
 - **Schema fixes** — add/repair JSON-LD per the s3 matrix. Reuse the site's existing
-  schema factory where one exists (`@noizu/seo` for Next.js fleet sites — don't
+  schema factory where one exists (the site's schema package — don't
   hand-roll parallel markup); place per-page types (FAQPage, Article,
   BreadcrumbList) with the page component/template, not the root layout.
 - **Internal-link fixes** — replace generic anchors with descriptive ones; link orphan

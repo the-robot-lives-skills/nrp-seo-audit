@@ -1,4 +1,4 @@
-schema: noizu.run-plan/v1
+schema: nrp.run-plan/v1
 name: nrp-seo-audit
 title: Per-Site SEO Audit & Optimize Run
 description: >-
@@ -19,7 +19,7 @@ x-provenance: "skills/product-experience/seo-guru (four modes, audit dimensions,
 
 inputs:
   - id: site_url
-    ask: "Production URL of the site to audit, including scheme (e.g. https://therobotplans.com)"
+    ask: "Production URL of the site to audit, including scheme (e.g. https://example-site.com)"
     from: user
     required: true
     dest: run_context.site_url

@@ -11,7 +11,7 @@ record before/after deltas, and report in a fixed, stakeholder-readable format.
 
 | Input | Ask | Required |
 |---|---|---|
-| `site_url` | Production URL including scheme (e.g. `https://therobotplans.com`) | yes |
+| `site_url` | Production URL including scheme (e.g. `https://example-site.com`) | yes |
 | `repo_path` | Site repo path for fix application; empty = audit-only, fixes recorded as handoff/deferred | no |
 | `focus` | `full` (default: technical + schema + content + citations) or a comma-separated subset | no (default) |
 | `window_days` | Measurement window in days documented for the delta comparison (default 14) | no (default) |
